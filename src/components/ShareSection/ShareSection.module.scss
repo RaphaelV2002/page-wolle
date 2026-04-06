@@ -16,23 +16,21 @@
 
     gap: $spacing-xs;
 
-      .title {
-    font-size: 32px;
-    font-weight: $font-weight-semibold;
-    text-transform: uppercase;
-    color: $Fill;
-    margin: 0;
-  }
+    .title {
+      font-size: 32px;
+      font-weight: $font-weight-semibold;
+      text-transform: uppercase;
+      color: $Fill;
+      margin: 0;
+    }
 
-  .description {
-    font-size: $font-size-large;
-    line-height: $font-size-large;
-    letter-spacing: 1%;
-    margin: 0;
+    .description {
+      font-size: $font-size-large;
+      line-height: $font-size-large;
+      letter-spacing: 1%;
+      margin: 0;
+    }
   }
-
-  }
-
 
   .button {
     margin-top: $spacing-md;

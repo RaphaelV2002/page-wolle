@@ -9,6 +9,7 @@
   border: 1px solid $Additional-grey-2;
   border-radius: $radius-sm;
   width: 365px;
+  height: fit-content;
 
   font-family: "Alumni Sans", sans-serif;
 
@@ -20,14 +21,16 @@
     .title {
       font-size: 32px;
       font-weight: $font-weight-semibold;
+
       text-transform: uppercase;
-      color: $Fill;
       margin: 0;
     }
 
     .description {
       font-size: $font-size-large;
       line-height: $font-size-large;
+      color: $Additional-grey-1;
+
       letter-spacing: 1%;
       margin: 0;
     }
@@ -35,5 +38,7 @@
 
   .button {
     margin-top: $spacing-md;
+    color: $Fill;
+    background: $Contrast;
   }
 }

@@ -1,12 +1,11 @@
 
 .fortuneSection {
   text-align: center;
+  flex: 1;
   display: flex;
   flex-direction: column;
-  width: 576px;
   padding: $spacing-lg;
   box-sizing: border-box;
-  max-width: 1200px;
   gap: $spacing-md;
   border: 1px solid $Additional-grey-2;
   border-radius: $radius-sm;

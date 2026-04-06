@@ -1,0 +1,199 @@
+.footer {
+  max-width: 1176px;
+  width: 100%;
+  border-radius: $radius-lg;
+  margin-top: $spacing-3xl;
+  padding: $spacing-2xl $spacing-lg $spacing-lg;
+  border: 2px solid $Additional-grey-2;
+  border-bottom: none;
+  color: $Contrast;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: $spacing-xl $spacing-lg;
+  margin-bottom: $spacing-2xl;
+}
+
+.col {
+  h4 {
+    color: $Additional-grey-1;
+    font-size: $font-size-xl;
+    font-family: "Alumni Sans", sans-serif;
+    font-weight: 600;
+    margin-bottom: $spacing-md;
+    letter-spacing: -0.2px;
+  }
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+
+  li a {
+    color: $Contrast;
+
+    text-decoration: none;
+    transition: color $transition-fast;
+    font-size: $font-size-large;
+  }
+}
+
+.iconLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.telegramButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 152px;
+  height: 48px;
+  gap: 16px;
+  padding-left: 16px;
+  padding-right: 16px;
+  border-radius: 40px;
+  background-color: $Contrast;
+  color: $color-background;
+  text-decoration: none;
+  transition: opacity $transition-fast;
+
+  &:hover {
+    opacity: 0.8;
+  }
+
+  svg {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+  }
+}
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: $spacing-lg;
+  padding-top: $spacing-lg;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: $spacing-lg;
+}
+
+.brand {
+  p {
+    margin: 0;
+    font-size: $font-size-base;
+    color: $color-text-light;
+  }
+}
+
+.brandName {
+  font-weight: 600;
+  font-size: $font-size-base;
+  font-size: $font-size-base;
+}
+
+.miniLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-md;
+  margin-top: $spacing-xs;
+
+  a {
+    color: $color-text-light;
+    text-decoration: none;
+  }
+}
+
+.badges {
+  display: flex;
+  gap: $spacing-md;
+}
+
+.badge {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: $radius-sm;
+  padding: 6px 12px;
+  font-size: $font-size-base;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background $transition-fast;
+  text-decoration: none;
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.social {
+  display: flex;
+  gap: $spacing-md;
+}
+
+.socialIcon {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 40px;
+  padding: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background $transition-fast;
+  color: $color-text-light;
+
+  &:hover {
+    background: $color-primary;
+    color: white;
+  }
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.quickLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: $spacing-md;
+  padding-top: $spacing-lg;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: $font-size-base;
+
+  span {
+    cursor: default;
+
+    &:hover {
+      //   color: $color-primary-light;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: $spacing-xl $spacing-md $spacing-md;
+  }
+
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .grid {
+    gap: $spacing-lg;
+  }
+}

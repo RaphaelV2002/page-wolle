@@ -3,43 +3,49 @@ import { ShareSection } from "./components/ShareSection/ShareSection";
 import styles from "./App.module.scss";
 import Header from "./components/Header/Header";
 import ShareCard from "./components/ShareCard/ShareCard";
+import Footer from "./components/Footer/Footer";
+import {
+  ShareIcon,
+  TelegramIcon,
+  GooglePlayIcon,
+} from "./components/ShareCard/Icons";
 
 const shareCards = [
   {
-    title: "Телеграм-канал",
+    title: "оставь отзыв",
     description:
-      "Опубликуй пост о Hiro в своём Telegram-канале с активной аудиторией от 1000 подписчиков",
-    buttonText: "Подробнее",
+      "Поделитесь своим мнением о HiroVPN и  получите 3 дня VPN бесплатно!",
+    buttonText: "Оставить отзыв",
   },
   {
-    title: "YouTube",
-    description:
-      "Сними видеообзор или короткий ролик о Hiro и получи до 90 дней бесплатного VPN",
-    buttonText: "Узнать больше",
+    title: "Поделиться с Друзьями",
+    description: "Пригласите друга в HiroVPN и получите 1 день VPN бесплатно!",
+    buttonText: "Поделиться",
+    icon: <ShareIcon />,
   },
   {
-    title: "Twitter/X",
+    title: "Поддержите нас лайками",
     description:
-      "Напиши тред или пост о Hiro с ссылкой на наш сайт и подари подписчикам VPN",
-    buttonText: "Показать условия",
+      "Поставьте лайки 5 комментариям, с которыми вы согласны, и мы подарим вам 2 дня VPN бесплатно!",
+    buttonText: "поддержать",
+    icon: <GooglePlayIcon />,
   },
   {
-    title: "Instagram",
-    description:
-      "Создай Reels или пост со ссылкой на Hiro в профиле с более чем 5000 подписчиков",
-    buttonText: "Присоединиться",
+    title: "Оцени нас в Google Картах",
+    description: "Поделись впечатлением и получи 1 день VPN в подарок!",
+    buttonText: "оценить",
   },
   {
-    title: "Блог",
-    description:
-      "Напиши развёрнутую статью о Hiro на своём блоге и получи щедрое вознаграждение",
-    buttonText: "Начать",
+    title: "Оцени нас в ЯНДЕКС Картах",
+    description: "Поделись впечатлением и получи 1 день VPN в подарок!",
+    buttonText: "оценить",
   },
   {
-    title: "Reddit",
+    title: "Подписаться на TG-канал ",
     description:
-      "Поделись ссылкой на Hiro в тематических сабреддитах и получи бонусные дни VPN",
-    buttonText: "Участвовать",
+      "Подпишитесь на канал HIroVPN - получайте новости и апдейты самыми первыми, а так же 1 день VPN бесплатно!",
+    buttonText: "подписаться",
+    icon: <TelegramIcon />,
   },
 ];
 
@@ -60,13 +66,13 @@ function App() {
                 title={card.title}
                 description={card.description}
                 buttonText={card.buttonText}
+                icon={card.icon}
               />
             ))}
           </div>
         </div>
-        <footer className={styles.footer}>
-          <p>&copy; 2023 Колесо фортуны. Все права защищены.</p>
-        </footer>
+
+        <Footer />
       </main>
     </div>
   );

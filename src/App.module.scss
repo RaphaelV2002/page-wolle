@@ -14,15 +14,15 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  // align-items: center;
-  // justify-content: center;
+  align-items: center;
+  justify-content: center;
 
 
 
   .content2 {
     flex: 1;
     display: flex;
-    flex-direction: сolumn;
+    flex-direction: column;
     // align-items: center;
     // justify-content: center;
     gap: $spacing-lg;
@@ -30,11 +30,12 @@
       .content {
     flex: 1;
     display: flex;
-    flex-direction: row;
+        flex-direction: row;
+
     align-items: center;
     justify-content: center;
     gap: $spacing-lg;
-    width: 1176px;
+    max-width: 1176px;
 
     .share {
       flex: 1;
@@ -49,8 +50,7 @@
 
 .fortuneSection {
   text-align: center;
-  width: 576px;
-  max-width: 1200px;
+
 }
 
 .title {
@@ -117,12 +117,6 @@
   }
 }
 
-.footer {
-  padding: $spacing-lg;
-  text-align: center;
-  color: $color-text-light;
-  font-size: $font-size-base;
-}
 
 @keyframes fadeIn {
   from {
@@ -162,7 +156,6 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: $spacing-lg;
-  justify-items: center;
 
   @media (max-width: 1200px) {
     grid-template-columns: repeat(2, 1fr);
