@@ -1,121 +1,75 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+import { FortuneSection } from "./components/FortuneSection/FortuneSection";
+import { ShareSection } from "./components/ShareSection/ShareSection";
+import styles from "./App.module.scss";
+import Header from "./components/Header/Header";
+import ShareCard from "./components/ShareCard/ShareCard";
+
+const shareCards = [
+  {
+    title: "Телеграм-канал",
+    description:
+      "Опубликуй пост о Hiro в своём Telegram-канале с активной аудиторией от 1000 подписчиков",
+    buttonText: "Подробнее",
+  },
+  {
+    title: "YouTube",
+    description:
+      "Сними видеообзор или короткий ролик о Hiro и получи до 90 дней бесплатного VPN",
+    buttonText: "Узнать больше",
+  },
+  {
+    title: "Twitter/X",
+    description:
+      "Напиши тред или пост о Hiro с ссылкой на наш сайт и подари подписчикам VPN",
+    buttonText: "Показать условия",
+  },
+  {
+    title: "Instagram",
+    description:
+      "Создай Reels или пост со ссылкой на Hiro в профиле с более чем 5000 подписчиков",
+    buttonText: "Присоединиться",
+  },
+  {
+    title: "Блог",
+    description:
+      "Напиши развёрнутую статью о Hiro на своём блоге и получи щедрое вознаграждение",
+    buttonText: "Начать",
+  },
+  {
+    title: "Reddit",
+    description:
+      "Поделись ссылкой на Hiro в тематических сабреддитах и получи бонусные дни VPN",
+    buttonText: "Участвовать",
+  },
+];
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+    <div className={styles.app}>
+      <main className={styles.mainContent}>
+        <Header />
+        <div className={styles.content2}>
+          <div className={styles.content}>
+            <FortuneSection />
+            <ShareSection />
+          </div>
+          <div className={styles.cardsGrid}>
+            {shareCards.map((card, index) => (
+              <ShareCard
+                key={index}
+                title={card.title}
+                description={card.description}
+                buttonText={card.buttonText}
+              />
+            ))}
+          </div>
         </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+        <footer className={styles.footer}>
+          <p>&copy; 2023 Колесо фортуны. Все права защищены.</p>
+        </footer>
+      </main>
+    </div>
+  );
 }
 
-export default App
+export default App;

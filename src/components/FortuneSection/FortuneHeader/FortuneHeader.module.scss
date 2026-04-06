@@ -1,0 +1,73 @@
+.header {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+  position: relative;
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.title {
+  font-family: "Alumni Sans", sans-serif;
+  text-align: left;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1em;
+  letter-spacing: 1%;
+  text-transform: uppercase;
+  color: #FDFDFD;
+  margin: 0;
+}
+
+.subtitle {
+  font-family: "Alumni Sans", sans-serif;
+    text-align: left;
+
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1em;
+  letter-spacing: 1%;
+  color: #C3C2BD;
+  margin: 0;
+}
+
+.imagePlaceholder {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 180px;
+  height: 100px;
+  background: #FFFFFF;
+  border-radius: 8px;
+}
+
+.star {
+  // width: 72px;
+  // height: 72px;
+}
+
+.starWinner {
+  animation: starPulse 1s ease-in-out infinite;
+  filter: drop-shadow(0 0 10px #ffd700);
+}
+
+@keyframes starPulse {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+  }
+  25% {
+    transform: scale(1.1) rotate(5deg);
+  }
+  50% {
+    transform: scale(1.2) rotate(0deg);
+  }
+  75% {
+    transform: scale(1.1) rotate(-5deg);
+  }
+}

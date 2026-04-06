@@ -1,0 +1,97 @@
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $spacing-md;
+  // padding: $spacing-2xl $spacing-md;
+  font-family: $font-family;
+}
+
+.drumFrame {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  height: fit-content;
+  height: 208px;
+  overflow: hidden;
+}
+
+.drumFrameSvg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.drumWrapper {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+}
+
+.drumTrack {
+  display: flex;
+  gap: 16px;
+  will-change: transform;
+
+  &.spinning {
+    transition: none;
+  }
+}
+
+
+
+.winnerAnnouncement {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-primary;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: $breakpoint-md) {
+  .container {
+    padding: $spacing-lg $spacing-sm;
+  }
+
+  .drumFrame {
+    height: 150px;
+  }
+
+  .spinButton {
+    padding: $spacing-sm + 2px $spacing-2xl + $spacing-xs;
+    font-size: $font-size-base;
+  }
+
+  .winnerAnnouncement {
+    font-size: $font-size-large;
+  }
+}
+
+@media (max-width: $breakpoint-sm) {
+  .drumFrame {
+    height: 120px;
+  }
+
+  .drumTrack {
+    gap: $spacing-xs + 2px;
+  }
+}

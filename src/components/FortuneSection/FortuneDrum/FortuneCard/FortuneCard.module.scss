@@ -1,0 +1,30 @@
+
+.card {
+  flex-shrink: 0;
+  width: 120px;
+  border-radius: $radius-md;
+  border: 2px solid $color-primary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $Additional-grey-1;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.topLabel {
+  font-size: $spacing-lg;
+  font-weight: $font-weight-bold;
+  font-family: 'Alumni Sans';
+}
+
+.bottomLabel {
+  font-size: $spacing-xl;
+  font-weight: $font-weight-medium;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}

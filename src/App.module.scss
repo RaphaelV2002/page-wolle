@@ -1,0 +1,174 @@
+@use "styles/variables" as *;
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px;
+}
+
+.mainContent {
+  height: 100%;
+
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  // align-items: center;
+  // justify-content: center;
+
+
+
+  .content2 {
+    flex: 1;
+    display: flex;
+    flex-direction: сolumn;
+    // align-items: center;
+    // justify-content: center;
+    gap: $spacing-lg;
+
+      .content {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-lg;
+    width: 1176px;
+
+    .share {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  }
+}
+
+.fortuneSection {
+  text-align: center;
+  width: 576px;
+  max-width: 1200px;
+}
+
+.title {
+  font-size: $font-size-3xl;
+  font-weight: $font-weight-bold;
+  margin-bottom: $spacing-md;
+  color: $color-text;
+}
+
+.subtitle {
+  font-size: $font-size-large;
+  color: $color-text-light;
+  margin-bottom: $spacing-xl;
+}
+
+.winnerModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  animation: fadeIn $transition-normal;
+}
+
+.winnerContent {
+  background: $color-surface-light;
+  padding: $spacing-3xl;
+  border-radius: $radius-xl;
+  text-align: center;
+  animation: scaleIn $transition-normal;
+
+  h2 {
+    font-size: $font-size-2xl;
+    margin-bottom: $spacing-md;
+    color: $color-text;
+  }
+
+  p {
+    font-size: $font-size-xl;
+    margin-bottom: $spacing-xl;
+    color: $color-text-light;
+  }
+}
+
+.winnerButton {
+  padding: $spacing-md $spacing-3xl;
+  font-size: $font-size-large;
+  font-weight: $font-weight-bold;
+  color: $color-surface-light;
+  background: $color-primary;
+  border: none;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  transition: all $transition-fast;
+
+  &:hover {
+    background: $color-primary-hover;
+    transform: translateY(-2px);
+  }
+}
+
+.footer {
+  padding: $spacing-lg;
+  text-align: center;
+  color: $color-text-light;
+  font-size: $font-size-base;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: $breakpoint-md) {
+  .title {
+    font-size: $spacing-xl + $spacing-xs;
+  }
+
+  .subtitle {
+    font-size: $font-size-base;
+  }
+
+  .mainContent {
+    padding: $spacing-lg $spacing-sm;
+  }
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $spacing-lg;
+  justify-items: center;
+
+  @media (max-width: 1200px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 800px) {
+    grid-template-columns: 1fr;
+  }
+}
